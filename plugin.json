@@ -1,0 +1,26 @@
+{
+  "api": 1,
+  "id": "mardo.vault-bookmarks",
+  "name": "Vault Bookmarks",
+  "description": "Organize Obsidian bookmarks, jump to headings and blocks, and check links in the active vault.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "app",
+  "permissions": ["files", "files:write"],
+  "commands": [
+    {"id": "jump", "title": "Quick-Jump to Bookmark"},
+    {"id": "note", "title": "Bookmark Current Note"},
+    {"id": "heading", "title": "Bookmark Current Heading"},
+    {"id": "block", "title": "Bookmark Current Block ID"},
+    {"id": "folder", "title": "Bookmark Folder"},
+    {"id": "group", "title": "Create Bookmark Group"},
+    {"id": "search", "title": "Bookmark Search"},
+    {"id": "import", "title": "Import .obsidian/bookmarks.json"},
+    {"id": "audit", "title": "Audit Bookmarks"}
+  ],
+  "settings": [
+    {"id": "bookmarksFile", "title": "Vault-relative bookmarks JSON file", "type": "text", "default": ".mardo-bookmarks.json"},
+    {"id": "importObsidianBookmarks", "title": "Start with Obsidian bookmarks when the file is absent", "type": "boolean", "default": true}
+  ]
+}
